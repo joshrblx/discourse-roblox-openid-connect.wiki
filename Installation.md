@@ -13,5 +13,6 @@ hooks:
 Below the docker_manager repo, add this line:
 
 `- git clone https://github.com/joshrblx/discourse-roblox-openid-connect.git`
+
 3. Rebuild your Discourse instance (`/var/discourse/launcher rebuild app`)
 4. The plugin should appear on your Discourse plugins page in the admin panel
