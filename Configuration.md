@@ -11,3 +11,5 @@ I plan on converting the binds from Roblox ranks to Discourse groups/titles to t
 `/lib/roblox_openid_connect_authenticator.rb`
 
 I'll 100% convert this to the panel for those who run in Docker and don't want to either have to fork their own repo or manually change this every time you rebuild
+
+**MAKE SURE YOUR ROBLOX OAUTH2 APP HAS THE `openid` AND `profile` SCOPES ENABLED!**
